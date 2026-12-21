@@ -28,7 +28,7 @@ jobs:
           mkdir -p ~/twrp && cd ~/twrp
           git config --global user.email "builder@github.com"
           git config --global user.name "TWRP Builder"
-          repo init --depth=1 -u https://github.com -b twrp-12.1
+          repo init --depth=1 -u https://github.comminimal-manifest-twrp/platform_manifest_twrp_aosp.git -b twrp-12.1
           repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
 
       - name: Copy Device Tree & Build
