@@ -1,0 +1,10 @@
+import /init.recovery.common.rc
+
+on early-init
+    exec u:r:modprobe:s0 -- /system/bin/modprobe -a -d /vendor/lib/modules \
+        trusty.ko trusty-ipc.ko trusty-irq.ko trusty-log.ko trusty-pm.ko trusty-virtio.ko \
+        unisoc-iommu.ko sprd-dmabuf.ko lcd_bias_adjust.ko sprd-drm.ko sprd-gsp.ko \
+        spi-sprd.ko trusty-tui.ko omnivision_tcm-modules.ko chipone-tddi-modules.ko \
+        jadard_touch-modules.ko focaltech_touch-modules.ko himax_mmi-modules.ko \
+        novatek_nt36528_spi_ts.ko focaltech_ft8725_spi_ts.ko focaltech_ft8756_spi_ts.ko nvt_nt36xxx_spi_ts.ko \
+        phy-sprd-commonphy.ko phy-sprd-qogirl6.ko musb_hdrc.ko musb_sprd.ko sc27xx_typec.ko sprd_tcpm.ko sprd_usbpinmux.ko
