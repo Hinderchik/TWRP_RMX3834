@@ -28,7 +28,7 @@ Recovery is built **exclusively as a `vendor_boot.img`** (boot header version 4)
 
 - **Vendor Boot Recovery** — TWRP recovery resources are merged into the vendor ramdisk of `vendor_boot.img`; no `recovery` partition is required.
 - **Stock-compatible `vendor_boot` header** — header version 4, `4096` page size, `0x05400000` ramdisk offset, `0x00000100` tags offset, `0x01f00000` DTB offset, and the real stock device DTB.
-- **Vendor kernel modules** — all prebuilt `.ko` modules under `recovery/root/vendor/lib/modules` (160 modules) are packed into `/vendor/lib/modules` and loaded during `early-init` by `init.recovery.ums9230_hulk.rc`.
+- **Vendor kernel modules** — all prebuilt `.ko` modules under `recovery/root/vendor/lib/modules` (153 kernel modules plus module metadata files) are packed into `/vendor/lib/modules` and loaded during `early-init` by `init.recovery.ums9230_hulk.rc`.
 - **Dynamic partitions & EROFS** — supports reading `super` logical partitions formatted with EROFS.
 - **FBE v2 decryption support** — configured for Android File-Based Encryption v2 and metadata decryption on `/data`.
 - **LZ4 ramdisk compression** — uses `lz4 -l -12 --favor-decSpeed` legacy format compatible with the 5.15 GKI kernel.

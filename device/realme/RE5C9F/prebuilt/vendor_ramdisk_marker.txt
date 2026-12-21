@@ -1,0 +1,1 @@
+TWRP vendor_boot ramdisk marker for Realme Note 50 (RMX3834 / RE5C9F).
