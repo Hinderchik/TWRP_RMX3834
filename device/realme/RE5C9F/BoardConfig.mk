@@ -80,3 +80,7 @@ TW_NO_SCREEN_BLANK := true
 TW_DEFAULT_BRIGHTNESS := 120
 TW_BRIGHTNESS_PATH := "/sys/class/backlight/sprd_backlight/brightness"
 TW_MAX_BRIGHTNESS := 255
+
+# Vendor Boot DTB
+BOARD_PREBUILT_DTBIMAGE_DIR := $(DEVICE_PATH)/prebuilt
+BOARD_INCLUDE_DTB_IN_BOOTIMG := true
